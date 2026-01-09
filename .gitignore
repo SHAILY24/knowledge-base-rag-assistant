@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.python-version
+
+# Node / Bun
+node_modules/
+frontend/dist/
+.vite/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+*.secret
+
+# Vector store / generated data (ChromaDB is regenerated; keep seed documents)
+data/chromadb/
+backend/data/chromadb/
+**/chroma*/
+*.bin
+*.sqlite3
+*.duckdb
+
+# Models / large artifacts
+models/
+*.pt
+*.onnx
+*.safetensors
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
