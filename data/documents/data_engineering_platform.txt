@@ -1,0 +1,13 @@
+{
+  "status": "ok",
+  "command": "scrape",
+  "meta": {
+    "timestamp": "2026-01-12T10:21:00Z"
+  },
+  "results": [
+    {
+      "url": "https://example.com/handbook/data-platform",
+      "content": "# Data Engineering Platform\n\nThe data platform is the foundation that every AI and analytics workload depends on. It is organized around a few durable principles: ingest once, model deliberately, govern centrally, and serve broadly.\n\n## Architecture\n\nRaw data is ingested from internal systems and external sources into a landing layer. Managed pipelines clean, conform, and model the data into curated layers (raw, staging, and serving). Transformations are version-controlled and tested like application code. A workflow orchestrator schedules and monitors the pipelines, with alerting on freshness and quality. Curated data lands in a cloud data warehouse that serves analytics, reporting, and downstream AI feature and embedding stores.\n\n## Data Quality\n\nQuality is enforced as a first-class step, not an afterthought. Every dataset has expectations for completeness, uniqueness, and validity. Records that fail are quarantined and reported rather than silently passed downstream. Lightweight deduplication and minimum-content checks run before data reaches retrieval or model layers, which keeps embeddings and search results clean.\n\n## Governance\n\nAccess is role-based and audited. Sensitive fields are masked or tokenized at ingestion. Lineage is tracked end to end so any served value can be traced back to its source. The same governance applies to documents used for retrieval-augmented generation: only approved corpora are indexed.\n\n## Why it matters for AI\n\nThe consistent lesson from internal reviews is that AI outcomes are bounded by data quality. A retrieval-augmented system is, in practice, an ETL pipeline with a language model on the end: extract text, chunk it, run quality checks, embed, store, and retrieve. Investments in pipelines, testing, and governance compound, because every model and every analyst draws from the same trusted layer rather than rebuilding it ad hoc.\n\n## Operational practices\n\nPipelines are idempotent and re-runnable. Schemas evolve through reviewed migrations. Costs are monitored per workload. Documentation lives next to the code it describes so it stays current."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "ok",
+  "command": "scrape",
+  "meta": {
+    "timestamp": "2026-01-12T10:18:00Z"
+  },
+  "results": [
+    {
+      "url": "https://example.com/handbook/ai-use-cases",
+      "content": "Applying machine learning to operational work is not new for the organization; teams have used statistical models and intelligent automation for over a decade. That experience shaped how generative AI was adopted: incrementally, with measurement, and close to the workflows it was meant to improve.\n\nHere are several representative ways AI is used today.\n\n## 1. Knowledge retrieval and assistance\n\nEmployees can ask natural-language questions and get answers grounded in approved internal documents. A retrieval layer finds the most relevant passages and a language model synthesizes a cited answer. This reduces time spent searching wikis, policy pages, and historical reports, and keeps answers anchored to source material rather than model memory.\n\n## 2. Document and media intelligence\n\nLong recordings, reports, and scanned documents are processed automatically. The system produces summaries, highlight segments, and structured extracts in minutes instead of hours. Reviewers keep final judgment, but the manual effort of locating the relevant moments is largely removed.\n\n## 3. Research and analysis acceleration\n\nResearch teams use AI to navigate very large internal datasets, generate candidate hypotheses, and prioritize the most promising directions. The model proposes; domain experts validate. The closed loop of model suggestion plus expert feedback continually improves the candidate quality.\n\n## 4. Process and recruitment optimization\n\nA recurring bottleneck in many programs is identifying and qualifying the right participants, sites, or records efficiently. Applying models to large de-identified datasets helps locate strong matches quickly while preserving rigor, after which operations teams confirm viability.\n\n## 5. Operational resilience\n\nPredictive models monitor supply, demand, and external signals to flag likely disruptions early, giving operations teams time to mitigate before impact. The same approach optimizes logistics and reduces waste.\n\n## 6. Commercial and service copilots\n\nGenerative copilots assist customer-facing teams with drafting, summarization, and next-best-action suggestions, all wrapped in compliance and review controls. The goal is consistency and speed, not autonomy.\n\nAcross every use case the pattern holds: AI augments expert work, humans stay accountable for decisions, and the value is measured rather than assumed."
+    }
+  ]
+}
